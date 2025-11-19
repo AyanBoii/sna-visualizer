@@ -1,16 +1,35 @@
-# React + Vite
+# SNA Visualizer: Graph Partitioning
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simplified, interactive visualization of the **Kernighan-Lin Algorithm** (Greedy Variation) for Social Network Analysis.
 
-Currently, two official plugins are available:
+This tool simulates **Community Detection** by attempting to split a random graph into two distinct groups (partitions) while minimizing the number of edges that cross between them (the "Cut Cost").
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📸 Demo Screenshot
 
-## React Compiler
+![App Screenshot](demo.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+*(Note: Place a file named `screenshot.png` in the root directory of this repository, or update the path above to point to your image.)*
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Force-Directed Physics:** Nodes naturally repel each other while being attracted by edges, with added "gravity" pulling them toward their assigned partition center.
+- **Real-Time Visualization:** Watch the algorithm evaluate nodes and swap them between groups to reduce tension.
+- **Interactive Controls:**
+  - **Auto Solve:** Runs the optimization loop automatically.
+  - **Single Step:** Execute one swap at a time to analyze the decision process.
+  - **Shuffle:** Randomize partitions to see how the algorithm recovers from a high-entropy state.
+- **Responsive Canvas:** Adapts to different screen sizes while maintaining high-resolution rendering.
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React 18
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS v4
+- **Icons:** Lucide React
+
+## ⚙️ Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/YOUR_USERNAME/sna-visualizer.git](https://github.com/YOUR_USERNAME/sna-visualizer.git)
+   cd sna-visualizer
