@@ -8,8 +8,6 @@ This tool simulates **Community Detection** by attempting to split a random grap
 
 ![App Screenshot](demo.png)
 
-*(Note: Place a file named `screenshot.png` in the root directory of this repository, or update the path above to point to your image.)*
-
 ## 🚀 Features
 
 - **Force-Directed Physics:** Nodes naturally repel each other while being attracted by edges, with added "gravity" pulling them toward their assigned partition center.
